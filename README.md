@@ -14,7 +14,7 @@
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/livecode.git
+git clone https://github.com/prabhjotsingh2011/livecode.git
 cd livecode
 
 # Make script executable
@@ -27,7 +27,7 @@ sudo mv livecode.sh /usr/local/bin/livecode
 ## Installation 2 (easy)
 
 ```bash
-curl -o livecode https://raw.githubusercontent.com/YOUR_USERNAME/livecode/main/livecode
+curl -o livecode https://raw.githubusercontent.com/prabhjotsingh2011/livecode/main/livecode
 chmod +x livecode
 sudo mv livecode /usr/local/bin/
 
